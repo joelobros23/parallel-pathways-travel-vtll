@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parallel Pathways Travel - Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-sans antialiased text-gray-100 bg-gray-900">
+
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-purple-900 via-indigo-900 to-blue-900 text-white shadow-lg">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-bold tracking-wider hover:text-purple-300 transition duration-300">Parallel Pathways Travel</a>
+            <nav class="hidden md:block">
+                <ul class="flex space-x-8">
+                    <li><a href="index.html" class="text-lg hover:text-purple-300 transition duration-300 border-b-2 border-transparent hover:border-purple-300 pb-1">Home</a></li>
+                    <li><a href="destinations.html" class="text-lg hover:text-purple-300 transition duration-300 border-b-2 border-transparent hover:border-purple-300 pb-1">Destinations</a></li>
+                    <li><a href="bookings.html" class="text-lg hover:text-purple-300 transition duration-300 border-b-2 border-transparent hover:border-purple-300 pb-1">Book Your Journey</a></li>
+                </ul>
+            </nav>
+            <!-- Mobile Menu Button (Hamburger) - hidden for this HTML, would be handled by JS -->
+            <button class="md:hidden text-white text-2xl focus:outline-none">
+                &#9776; 
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen bg-cover bg-center" style="background-image: url('https://images.pexels.com/photos/276092/pexels-photo-276092.jpeg?auto=compress&cs=tinysrgb&h=650&w=940');">
+        <div class="absolute inset-0 bg-black opacity-70"></div>
+        <div class="relative z-10 flex flex-col items-center justify-center h-full text-center px-6">
+            <h1 class="text-6xl md:text-8xl font-extrabold text-white leading-tight mb-6 animate-fade-in-up">Your Next Dimension Awaits</h1>
+            <p class="text-xl md:text-2xl text-gray-200 mb-10 max-w-2xl animate-fade-in-up delay-200">
+                Explore the fabric of reality with Parallel Pathways Travel – your bespoke guide to alternate worlds.
+            </p>
+            <a href="destinations.html" class="bg-purple-600 hover:bg-purple-700 text-white font-bold py-4 px-10 rounded-full text-xl shadow-lg transform hover:scale-105 transition duration-300 ease-in-out animate-fade-in-up delay-400">
+                Begin Your Interdimensional Journey
+            </a>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="py-20 bg-gray-950">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-5xl font-extrabold text-white mb-12">Who We Are</h2>
+            <div class="max-w-4xl mx-auto text-lg text-gray-300 leading-relaxed space-y-8">
+                <p>
+                    Parallel Pathways Travel isn't just a travel agency; we're your cosmic cartographers, your temporal escorts, and your interdimensional concierges. We specialize in crafting unparalleled adventures to alternate realities, ensuring every journey is as unique as the universe you're about to explore.
+                </p>
+                <p>
+                    From worlds where prehistoric beasts roam free to realms where magic dictates destiny, or even where humanity has transcended physical form, our bespoke tours are designed to ignite your sense of wonder and push the boundaries of your imagination.
+                </p>
+                <p class="font-semibold text-purple-400">
+                    We handle all the complexities, including comprehensive paradox insurance and reality-stabilization protocols, so you can focus solely on the incredible experience of traversing the multiverse.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Pathways Section -->
+    <section class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-extrabold text-white text-center mb-16">Pathways We Pave</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-12">
+                
+                <!-- Pathway 1: Dinosaurs Never Died -->
+                <div class="bg-gray-800 rounded-xl shadow-xl overflow-hidden transform hover:scale-105 transition duration-300 ease-in-out group">
+                    <img src="https://images.pexels.com/photos/1722316/pexels-photo-1722316.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="World where dinosaurs never died" class="w-full h-64 object-cover group-hover:opacity-80 transition duration-300">
+                    <div class="p-8">
+                        <h3 class="text-3xl font-bold text-white mb-4">Primeval Earth Reimagined</h3>
+                        <p class="text-gray-300 mb-6">
+                            Journey back to a primordial era where the great lizards never vanished. Witness thriving ecosystems dominated by majestic dinosaurs, from towering Brachiosauruses to the fearsome T-Rex. An unparalleled wildlife experience!
+                        </p>
+                        <a href="destinations.html" class="text-purple-400 hover:text-purple-300 font-semibold text-lg flex items-center">
+                            Explore Dinosaur Worlds 
+                            <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Pathway 2: Magic is Real -->
+                <div class="bg-gray-800 rounded-xl shadow-xl overflow-hidden transform hover:scale-105 transition duration-300 ease-in-out group">
+                    <img src="https://images.pexels.com/photos/4329789/pexels-photo-4329789.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="World where magic is real" class="w-full h-64 object-cover group-hover:opacity-80 transition duration-300">
+                    <div class="p-8">
+                        <h3 class="text-3xl font-bold text-white mb-4">Realms of Enchantment</h3>
+                        <p class="text-gray-300 mb-6">
+                            Step into dimensions where arcane arts flourish, mythical creatures roam, and reality bends to the will of powerful mages. Learn ancient spells, witness breathtaking rituals, and discover worlds built on pure magic.
+                        </p>
+                        <a href="destinations.html" class="text-purple-400 hover:text-purple-300 font-semibold text-lg flex items-center">
+                            Uncover Magical Worlds 
+                            <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Pathway 3: Humans Evolved into Energy Beings -->
+                <div class="bg-gray-800 rounded-xl shadow-xl overflow-hidden transform hover:scale-105 transition duration-300 ease-in-out group">
+                    <img src="https://images.pexels.com/photos/277590/pexels-photo-277590.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="World where humans are energy beings" class="w-full h-64 object-cover group-hover:opacity-80 transition duration-300">
+                    <div class="p-8">
+                        <h3 class="text-3xl font-bold text-white mb-4">Ascended Civilizations</h3>
+                        <p class="text-gray-300 mb-6">
+                            Experience futures where humanity has transcended physical forms, evolving into pure energy or light beings. Witness their advanced societies, communicate telepathically, and glimpse the ultimate potential of consciousness.
+                        </p>
+                        <a href="destinations.html" class="text-purple-400 hover:text-purple-300 font-semibold text-lg flex items-center">
+                            Visit Evolved Futures 
+                            <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="py-20 bg-gradient-to-r from-blue-900 to-indigo-900 text-center">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-extrabold text-white mb-8">Ready to Traverse the Multiverse?</h2>
+            <p class="text-xl text-gray-200 mb-12 max-w-3xl mx-auto">
+                Your extraordinary journey into the unknown is just a click away. Let Parallel Pathways Travel craft your bespoke interdimensional adventure.
+            </p>
+            <a href="bookings.html" class="bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-5 px-12 rounded-full text-2xl shadow-xl transform hover:scale-105 transition duration-300 ease-in-out">
+                Book Your Paradox-Proof Journey
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-400 py-10">
+        <div class="container mx-auto px-6 text-center md:flex md:justify-between md:items-center">
+            <p>&copy; 2024 Parallel Pathways Travel. All rights reserved.</p>
+            <ul class="flex justify-center space-x-6 mt-6 md:mt-0">
+                <li><a href="index.html" class="hover:text-white transition duration-300">Home</a></li>
+                <li><a href="destinations.html" class="hover:text-white transition duration-300">Destinations</a></li>
+                <li><a href="bookings.html" class="hover:text-white transition duration-300">Bookings</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
